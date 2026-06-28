@@ -1,5 +1,5 @@
 
-# Assignment 13: Database Task - REST API with Express & Mongoose 🚀
+# Database Task - REST API with Express & Mongoose 🚀
 
 > A complete CRUD RESTful API built with Node.js, Express, and MongoDB Atlas, following industry-standard MVC Architecture.
 
